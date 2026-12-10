@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session status colors",
+    "description": "Colors each session name in the left sidebar by its state. Amber: waiting for your decision (approval, plan review, or a question). Red: its latest turn ended with an error, was blocked, or hit the output limit; its goal is blocked; or it needs a format migration. Blue: running, including subagents and provider retries. Green: finished in the background and not opened yet. Idle, stopped, and archived sessions keep the default color. A session with a fault also shows a red dot and a line on its hover card. Nothing to configure: turn the plugin off in Plugins to restore the default."
+  }
+}

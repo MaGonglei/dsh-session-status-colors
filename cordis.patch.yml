@@ -1,0 +1,4 @@
+- insert:
+    - id: session-status-colors
+      name: '@magonglei/session-status-colors'
+      config: {}

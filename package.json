@@ -5,6 +5,12 @@
   "description": "Colors session names in the left sidebar by their live status",
   "license": "MIT",
   "publishConfig": { "access": "public" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaGonglei/dsh-session-status-colors.git"
+  },
+  "homepage": "https://github.com/MaGonglei/dsh-session-status-colors#readme",
+  "bugs": { "url": "https://github.com/MaGonglei/dsh-session-status-colors/issues" },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
